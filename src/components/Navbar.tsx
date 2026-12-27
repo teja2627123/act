@@ -37,7 +37,7 @@ export default function Navbar() {
           <Link href="/" className="flex items-center space-x-3 group">
             <div className="relative w-14 h-14 md:w-16 md:h-16 rounded-full overflow-hidden border-2 border-transparent group-hover:border-gym-red transition-all duration-300 drop-shadow-[0_0_10px_rgba(230,0,0,0.5)]">
               <Image 
-                src="/logo.jpg" 
+                src="/logo.png" 
                 alt="Actinn Fitness Logo" 
                 fill
                 className="object-cover"
